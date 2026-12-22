@@ -13,7 +13,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/nextbillion-ai/maps-ios-distribution", exact: "2.4.0"),
+        .package(url: "https://github.com/nextbillion-ai/maps-ios-distribution", exact: "2.5.0"),
         .package(url: "https://github.com/nextbillion-ai/turf-distribution", exact: "3.0.1")
     ],
     targets: [
@@ -28,13 +28,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "NbmapNavigation",
-            url: "https://github.com/nextbillion-ai/navigation-ios-distribution/releases/download/4.2.0/navigation.xcframework.zip",
-            checksum: "cf149e99ff157bd99a9380f89568a57e61d74226bc526badfd1acb0e4bb3b6f4"
+            url: "https://github.com/nextbillion-ai/navigation-ios-distribution/releases/download/4.3.0/navigation.xcframework.zip",
+            checksum: "6219194cf9c42a1bc9ae991b7af867b3ee03250ce7fafa564ebc9c10cf15685f"
         ),
         .binaryTarget(
             name: "NbmapCoreNavigation",
-            url: "https://github.com/nextbillion-ai/navigation-ios-distribution/releases/download/4.2.0/navigation-core.xcframework.zip",
-            checksum: "5a4769e246e6f37e2c76bbaf04e8064b3523320b63e20c7556334f4e9675782b"
+            url: "https://github.com/nextbillion-ai/navigation-ios-distribution/releases/download/4.3.0/navigation-core.xcframework.zip",
+            checksum: "7c38820efc8daa962aab3f6f880cbd7fcdfd1ab163eb28b51159773733e670ad"
         )
     ]
 )
