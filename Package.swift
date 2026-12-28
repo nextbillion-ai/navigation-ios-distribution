@@ -28,13 +28,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "NbmapNavigation",
-            url: "https://github.com/nextbillion-ai/navigation-ios-distribution/releases/download/4.3.0/navigation.xcframework.zip",
-            checksum: "6219194cf9c42a1bc9ae991b7af867b3ee03250ce7fafa564ebc9c10cf15685f"
+            url: "https://github.com/nextbillion-ai/navigation-ios-distribution/releases/download/4.3.1-beta.1/navigation.xcframework.zip",
+            checksum: "2d9711b689f29ee5b66f203af555777f650f0f7173c520981d21c6a3920d316e"
         ),
         .binaryTarget(
             name: "NbmapCoreNavigation",
-            url: "https://github.com/nextbillion-ai/navigation-ios-distribution/releases/download/4.3.0/navigation-core.xcframework.zip",
-            checksum: "7c38820efc8daa962aab3f6f880cbd7fcdfd1ab163eb28b51159773733e670ad"
+            url: "https://github.com/nextbillion-ai/navigation-ios-distribution/releases/download/4.3.1-beta.1/navigation-core.xcframework.zip",
+            checksum: "4abd61fc4e0ea477fe411d1f2169e98a6f2526c0fcb2563fb6ff22bac3125271"
         )
     ]
 )
